@@ -32,7 +32,8 @@ beforeAll(async () => {
   });
   await server.listen();
   browser = await chromium.launch({ channel: "chrome", headless: true, args: ["--mute-audio"] });
-});
+  // A cold start of Chrome on a small CI machine can take longer than the default five seconds.
+}, 60_000);
 afterAll(async () => {
   await browser?.close();
   await server?.close();
