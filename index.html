@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#2a1c0e" />
+    <title>Shoalsong · sound bench</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/src/bench/bench.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Shoalsong <span>sound bench</span></h1>
+        <button type="button" id="dive">Dive</button>
+      </header>
+      <div id="songs" role="radiogroup" aria-labelledby="songs-name"></div>
+      <p id="status" role="status"></p>
+
+      <div class="columns">
+        <section aria-label="Arrangement">
+          <div class="row" data-depth="shore">
+            <h2>Shore <span class="ear"></span></h2>
+            <div class="spots"></div>
+          </div>
+          <div class="row" data-depth="harbor">
+            <h2>Harbor <span class="ear"></span></h2>
+            <div class="spots"></div>
+          </div>
+          <div class="tools">
+            <fieldset id="ears">
+              <legend>Listen from</legend>
+              <label><input type="radio" name="ear" value="shore" />Shore</label>
+              <label><input type="radio" name="ear" value="harbor" />Harbor</label>
+              <label><input type="radio" name="ear" value="everything" checked />Everything</label>
+            </fieldset>
+            <button type="button" id="shuffle">Shuffle</button>
+          </div>
+        </section>
+
+        <section>
+          <h2>Neighbors</h2>
+          <ul id="pairs"></ul>
+        </section>
+
+        <section>
+          <h2>Voices</h2>
+          <ul id="voices"></ul>
+        </section>
+      </div>
+    </main>
+    <script type="module" src="/src/bench/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,23 @@
+# Environment and editor files
+.env
+.env.*
+*.key
+*.pem
+.DS_Store
+.idea/
+.vscode/
+
+# Generated
+node_modules/
+/dist/
+/renders/
+/captures/
+*.tsbuildinfo
+*.log
+
+# Working files
+/scratch/
+*.blend[0-9]*
+*.psd
+*.mp4
+*.mov

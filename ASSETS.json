@@ -1,0 +1,50 @@
+[
+  {
+    "path": "content/creatures/umbrelline/umbrelline.glb",
+    "sha256": "d2bc711cd63b6b81bdf855d5a00b5b46a44b28ff4cbcac261fde1d0e7bbe28a8",
+    "source": "docs/umbrelline.md",
+    "license": "MIT",
+    "reviewedBy": "Codex review agent",
+    "reviewedOn": "2026-12-28"
+  },
+  {
+    "path": "docs/media/bench-controls.png",
+    "sha256": "865216ea70d6c0d4efef0c8942a065434c2454082f9ac63e6f7c737f8444853d",
+    "source": "original",
+    "license": "MIT",
+    "reviewedBy": "Claude review agent",
+    "reviewedOn": "2026-12-28"
+  },
+  {
+    "path": "docs/media/bench-mobile.png",
+    "sha256": "bceadee14593a73aab2566f955571b9203b2c80394d617ce5d4324d57ef4e188",
+    "source": "original",
+    "license": "MIT",
+    "reviewedBy": "Claude review agent",
+    "reviewedOn": "2026-12-28"
+  },
+  {
+    "path": "docs/media/bench-playing.png",
+    "sha256": "474a851cf8a96b4b5caeabcf8dc0c6cbabb2e1c18f6d1971b5af3e755c1baa94",
+    "source": "original",
+    "license": "MIT",
+    "reviewedBy": "Claude review agent",
+    "reviewedOn": "2026-12-28"
+  },
+  {
+    "path": "docs/media/bench-saltglass-reel.png",
+    "sha256": "7b03472e003e9d8662849e8beb0fd2398719983efafb05d1a888c1101b7b9b30",
+    "source": "original",
+    "license": "MIT",
+    "reviewedBy": "Claude review agent",
+    "reviewedOn": "2026-12-28"
+  },
+  {
+    "path": "docs/media/umbrelline-model.png",
+    "sha256": "92021e3a09b3f8417e070a07414e8eb270aaecfd7280a2851b653f9e3bdcc73e",
+    "source": "content/creatures/umbrelline/umbrelline.glb",
+    "license": "MIT",
+    "reviewedBy": "Codex review agent",
+    "reviewedOn": "2026-12-28"
+  }
+]

@@ -1,0 +1,1841 @@
+{
+  "version": 1,
+  "bpm": 108,
+  "loopBeats": 32,
+  "chords": [
+    {
+      "name": "F",
+      "beat": 0,
+      "beats": 4,
+      "tones": ["F", "A", "C"]
+    },
+    {
+      "name": "C",
+      "beat": 4,
+      "beats": 4,
+      "tones": ["C", "E", "G"]
+    },
+    {
+      "name": "Dm",
+      "beat": 8,
+      "beats": 4,
+      "tones": ["D", "F", "A"]
+    },
+    {
+      "name": "Bb",
+      "beat": 12,
+      "beats": 4,
+      "tones": ["Bb", "D", "F"]
+    },
+    {
+      "name": "F",
+      "beat": 16,
+      "beats": 4,
+      "tones": ["F", "A", "C"]
+    },
+    {
+      "name": "C",
+      "beat": 20,
+      "beats": 4,
+      "tones": ["C", "E", "G"]
+    },
+    {
+      "name": "Bb",
+      "beat": 24,
+      "beats": 4,
+      "tones": ["Bb", "D", "F"]
+    },
+    {
+      "name": "C",
+      "beat": 28,
+      "beats": 4,
+      "tones": ["C", "E", "G"]
+    }
+  ],
+  "reply": [
+    {
+      "beat": 8,
+      "beats": 1,
+      "pitch": "A4"
+    },
+    {
+      "beat": 9,
+      "beats": 0.5,
+      "pitch": "F4"
+    },
+    {
+      "beat": 9.5,
+      "beats": 0.5,
+      "pitch": "A4"
+    },
+    {
+      "beat": 10,
+      "beats": 1,
+      "pitch": "C5"
+    },
+    {
+      "beat": 11,
+      "beats": 1,
+      "pitch": "A4"
+    },
+    {
+      "beat": 12,
+      "beats": 1,
+      "pitch": "G4"
+    },
+    {
+      "beat": 13,
+      "beats": 0.5,
+      "pitch": "F4"
+    },
+    {
+      "beat": 13.5,
+      "beats": 0.5,
+      "pitch": "G4"
+    },
+    {
+      "beat": 14,
+      "beats": 1.5,
+      "pitch": "F4"
+    },
+    {
+      "beat": 24,
+      "beats": 1,
+      "pitch": "D5"
+    },
+    {
+      "beat": 25,
+      "beats": 0.5,
+      "pitch": "C5"
+    },
+    {
+      "beat": 25.5,
+      "beats": 0.5,
+      "pitch": "Bb4"
+    },
+    {
+      "beat": 26,
+      "beats": 1,
+      "pitch": "G4"
+    },
+    {
+      "beat": 27,
+      "beats": 1,
+      "pitch": "F4"
+    },
+    {
+      "beat": 28,
+      "beats": 1,
+      "pitch": "G4"
+    },
+    {
+      "beat": 29,
+      "beats": 0.5,
+      "pitch": "A4"
+    },
+    {
+      "beat": 29.5,
+      "beats": 0.5,
+      "pitch": "G4"
+    },
+    {
+      "beat": 30,
+      "beats": 1.5,
+      "pitch": "C5"
+    }
+  ],
+  "parts": {
+    "postling": [
+      {
+        "sound": "postling-la",
+        "beat": 0,
+        "beats": 1,
+        "pitch": "C5",
+        "gain": 0.76
+      },
+      {
+        "sound": "postling-la",
+        "beat": 1,
+        "beats": 0.5,
+        "pitch": "A4",
+        "gain": 0.84
+      },
+      {
+        "sound": "postling-la",
+        "beat": 1.5,
+        "beats": 0.5,
+        "pitch": "C5",
+        "gain": 0.84
+      },
+      {
+        "sound": "postling-la",
+        "beat": 2,
+        "beats": 1,
+        "pitch": "D5",
+        "gain": 0.66
+      },
+      {
+        "sound": "postling-la",
+        "beat": 3,
+        "beats": 1,
+        "pitch": "C5",
+        "gain": 0.66
+      },
+      {
+        "sound": "postling-la",
+        "beat": 4,
+        "beats": 1,
+        "pitch": "G4",
+        "gain": 0.66
+      },
+      {
+        "sound": "postling-la",
+        "beat": 5,
+        "beats": 0.5,
+        "pitch": "E4",
+        "gain": 0.84
+      },
+      {
+        "sound": "postling-la",
+        "beat": 5.5,
+        "beats": 0.5,
+        "pitch": "G4",
+        "gain": 0.84
+      },
+      {
+        "sound": "postling-la",
+        "beat": 6,
+        "beats": 1.5,
+        "pitch": "A4",
+        "gain": 0.66
+      },
+      {
+        "sound": "postling-paper",
+        "beat": 7,
+        "beats": 2.5,
+        "pitch": null,
+        "gain": 0.13
+      },
+      {
+        "sound": "postling-la",
+        "beat": 16,
+        "beats": 1,
+        "pitch": "C5",
+        "gain": 0.76
+      },
+      {
+        "sound": "postling-la",
+        "beat": 17,
+        "beats": 0.5,
+        "pitch": "A4",
+        "gain": 0.84
+      },
+      {
+        "sound": "postling-la",
+        "beat": 17.5,
+        "beats": 0.5,
+        "pitch": "C5",
+        "gain": 0.84
+      },
+      {
+        "sound": "postling-la",
+        "beat": 18,
+        "beats": 1,
+        "pitch": "D5",
+        "gain": 0.66
+      },
+      {
+        "sound": "postling-la",
+        "beat": 19,
+        "beats": 1,
+        "pitch": "F5",
+        "gain": 0.48
+      },
+      {
+        "sound": "postling-la",
+        "beat": 20,
+        "beats": 1,
+        "pitch": "E5",
+        "gain": 0.66
+      },
+      {
+        "sound": "postling-la",
+        "beat": 21,
+        "beats": 0.5,
+        "pitch": "D5",
+        "gain": 0.84
+      },
+      {
+        "sound": "postling-la",
+        "beat": 21.5,
+        "beats": 0.5,
+        "pitch": "C5",
+        "gain": 0.84
+      },
+      {
+        "sound": "postling-la",
+        "beat": 22,
+        "beats": 1.5,
+        "pitch": "G4",
+        "gain": 0.66
+      },
+      {
+        "sound": "postling-paper",
+        "beat": 23,
+        "beats": 2.5,
+        "pitch": null,
+        "gain": 0.13
+      }
+    ],
+    "umbrelline": [
+      {
+        "sound": "umbrelline-open",
+        "beat": 0,
+        "beats": 2,
+        "pitch": null,
+        "gain": 0.11
+      },
+      {
+        "sound": "umbrelline-chime",
+        "beat": 0.5,
+        "beats": 1.5,
+        "pitch": "C6",
+        "gain": 0.3
+      },
+      {
+        "sound": "umbrelline-open",
+        "beat": 4,
+        "beats": 2,
+        "pitch": null,
+        "gain": 0.11
+      },
+      {
+        "sound": "umbrelline-chime",
+        "beat": 4.5,
+        "beats": 1.5,
+        "pitch": "C6",
+        "gain": 0.3
+      },
+      {
+        "sound": "umbrelline-open",
+        "beat": 8,
+        "beats": 2,
+        "pitch": null,
+        "gain": 0.11
+      },
+      {
+        "sound": "umbrelline-chime",
+        "beat": 8,
+        "beats": 2,
+        "pitch": "D5",
+        "gain": 0.31
+      },
+      {
+        "sound": "umbrelline-chime",
+        "beat": 8.5,
+        "beats": 1.5,
+        "pitch": "A5",
+        "gain": 0.31
+      },
+      {
+        "sound": "umbrelline-open",
+        "beat": 12,
+        "beats": 2,
+        "pitch": null,
+        "gain": 0.11
+      },
+      {
+        "sound": "umbrelline-chime",
+        "beat": 12,
+        "beats": 2,
+        "pitch": "D5",
+        "gain": 0.31
+      },
+      {
+        "sound": "umbrelline-chime",
+        "beat": 12.5,
+        "beats": 1.5,
+        "pitch": "Bb5",
+        "gain": 0.31
+      },
+      {
+        "sound": "umbrelline-open",
+        "beat": 16,
+        "beats": 2,
+        "pitch": null,
+        "gain": 0.11
+      },
+      {
+        "sound": "umbrelline-chime",
+        "beat": 16.5,
+        "beats": 1.5,
+        "pitch": "C6",
+        "gain": 0.3
+      },
+      {
+        "sound": "umbrelline-open",
+        "beat": 20,
+        "beats": 2,
+        "pitch": null,
+        "gain": 0.11
+      },
+      {
+        "sound": "umbrelline-chime",
+        "beat": 20.5,
+        "beats": 1.5,
+        "pitch": "C6",
+        "gain": 0.3
+      },
+      {
+        "sound": "umbrelline-open",
+        "beat": 24,
+        "beats": 2,
+        "pitch": null,
+        "gain": 0.11
+      },
+      {
+        "sound": "umbrelline-chime",
+        "beat": 24,
+        "beats": 2,
+        "pitch": "D5",
+        "gain": 0.31
+      },
+      {
+        "sound": "umbrelline-chime",
+        "beat": 24.5,
+        "beats": 1.5,
+        "pitch": "Bb5",
+        "gain": 0.31
+      },
+      {
+        "sound": "umbrelline-open",
+        "beat": 28,
+        "beats": 2,
+        "pitch": null,
+        "gain": 0.11
+      },
+      {
+        "sound": "umbrelline-chime",
+        "beat": 28,
+        "beats": 2,
+        "pitch": "E5",
+        "gain": 0.31
+      },
+      {
+        "sound": "umbrelline-chime",
+        "beat": 28.5,
+        "beats": 1.5,
+        "pitch": "C6",
+        "gain": 0.31
+      }
+    ],
+    "mirrorwick": [
+      {
+        "sound": "mirrorwick-tap",
+        "beat": 0.5,
+        "beats": 0.5,
+        "pitch": "C5",
+        "gain": 0.19
+      },
+      {
+        "sound": "mirrorwick-tap",
+        "beat": 1.5,
+        "beats": 0.5,
+        "pitch": "A4",
+        "gain": 0.19
+      },
+      {
+        "sound": "mirrorwick-tap",
+        "beat": 2.5,
+        "beats": 0.5,
+        "pitch": "C5",
+        "gain": 0.19
+      },
+      {
+        "sound": "mirrorwick-tap",
+        "beat": 3.5,
+        "beats": 0.5,
+        "pitch": "F5",
+        "gain": 0.19
+      },
+      {
+        "sound": "mirrorwick-tap",
+        "beat": 4.5,
+        "beats": 0.5,
+        "pitch": "C5",
+        "gain": 0.19
+      },
+      {
+        "sound": "mirrorwick-tap",
+        "beat": 5.5,
+        "beats": 0.5,
+        "pitch": "G4",
+        "gain": 0.19
+      },
+      {
+        "sound": "mirrorwick-tap",
+        "beat": 6.5,
+        "beats": 0.5,
+        "pitch": "C5",
+        "gain": 0.19
+      },
+      {
+        "sound": "mirrorwick-tap",
+        "beat": 7.5,
+        "beats": 0.5,
+        "pitch": "E5",
+        "gain": 0.19
+      },
+      {
+        "sound": "mirrorwick-tap",
+        "beat": 8.5,
+        "beats": 0.5,
+        "pitch": "A4",
+        "gain": 0.19
+      },
+      {
+        "sound": "mirrorwick-tap",
+        "beat": 9.5,
+        "beats": 0.5,
+        "pitch": "F4",
+        "gain": 0.19
+      },
+      {
+        "sound": "mirrorwick-tap",
+        "beat": 10.5,
+        "beats": 0.5,
+        "pitch": "A4",
+        "gain": 0.19
+      },
+      {
+        "sound": "mirrorwick-tap",
+        "beat": 11.5,
+        "beats": 0.5,
+        "pitch": "D5",
+        "gain": 0.19
+      },
+      {
+        "sound": "mirrorwick-tap",
+        "beat": 12.5,
+        "beats": 0.5,
+        "pitch": "Bb4",
+        "gain": 0.19
+      },
+      {
+        "sound": "mirrorwick-tap",
+        "beat": 13.5,
+        "beats": 0.5,
+        "pitch": "F4",
+        "gain": 0.19
+      },
+      {
+        "sound": "mirrorwick-tap",
+        "beat": 14.5,
+        "beats": 0.5,
+        "pitch": "Bb4",
+        "gain": 0.19
+      },
+      {
+        "sound": "mirrorwick-tap",
+        "beat": 15.5,
+        "beats": 0.5,
+        "pitch": "D5",
+        "gain": 0.19
+      },
+      {
+        "sound": "mirrorwick-tap",
+        "beat": 16.5,
+        "beats": 0.5,
+        "pitch": "C5",
+        "gain": 0.19
+      },
+      {
+        "sound": "mirrorwick-tap",
+        "beat": 17.5,
+        "beats": 0.5,
+        "pitch": "A4",
+        "gain": 0.19
+      },
+      {
+        "sound": "mirrorwick-tap",
+        "beat": 18.5,
+        "beats": 0.5,
+        "pitch": "C5",
+        "gain": 0.19
+      },
+      {
+        "sound": "mirrorwick-tap",
+        "beat": 19.5,
+        "beats": 0.5,
+        "pitch": "F5",
+        "gain": 0.19
+      },
+      {
+        "sound": "mirrorwick-tap",
+        "beat": 20.5,
+        "beats": 0.5,
+        "pitch": "C5",
+        "gain": 0.19
+      },
+      {
+        "sound": "mirrorwick-tap",
+        "beat": 21.5,
+        "beats": 0.5,
+        "pitch": "G4",
+        "gain": 0.19
+      },
+      {
+        "sound": "mirrorwick-tap",
+        "beat": 22.5,
+        "beats": 0.5,
+        "pitch": "C5",
+        "gain": 0.19
+      },
+      {
+        "sound": "mirrorwick-tap",
+        "beat": 23.5,
+        "beats": 0.5,
+        "pitch": "E5",
+        "gain": 0.19
+      },
+      {
+        "sound": "mirrorwick-tap",
+        "beat": 24.5,
+        "beats": 0.5,
+        "pitch": "Bb4",
+        "gain": 0.19
+      },
+      {
+        "sound": "mirrorwick-tap",
+        "beat": 25.5,
+        "beats": 0.5,
+        "pitch": "F4",
+        "gain": 0.19
+      },
+      {
+        "sound": "mirrorwick-tap",
+        "beat": 26.5,
+        "beats": 0.5,
+        "pitch": "Bb4",
+        "gain": 0.19
+      },
+      {
+        "sound": "mirrorwick-tap",
+        "beat": 27.5,
+        "beats": 0.5,
+        "pitch": "D5",
+        "gain": 0.19
+      },
+      {
+        "sound": "mirrorwick-tap",
+        "beat": 28.5,
+        "beats": 0.5,
+        "pitch": "C5",
+        "gain": 0.19
+      },
+      {
+        "sound": "mirrorwick-tap",
+        "beat": 29.5,
+        "beats": 0.5,
+        "pitch": "G4",
+        "gain": 0.19
+      },
+      {
+        "sound": "mirrorwick-tap",
+        "beat": 30.5,
+        "beats": 0.5,
+        "pitch": "C5",
+        "gain": 0.19
+      },
+      {
+        "sound": "mirrorwick-tap",
+        "beat": 31.5,
+        "beats": 0.5,
+        "pitch": "E5",
+        "gain": 0.19
+      }
+    ],
+    "moorling": [
+      {
+        "sound": "moorling-twang",
+        "beat": 0,
+        "beats": 1,
+        "pitch": "F3",
+        "gain": 0.72
+      },
+      {
+        "sound": "moorling-twang",
+        "beat": 1,
+        "beats": 1,
+        "pitch": "C4",
+        "gain": 0.72
+      },
+      {
+        "sound": "moorling-twang",
+        "beat": 2.5,
+        "beats": 1,
+        "pitch": "A3",
+        "gain": 0.72
+      },
+      {
+        "sound": "moorling-twang",
+        "beat": 3.5,
+        "beats": 0.5,
+        "pitch": "C4",
+        "gain": 0.72
+      },
+      {
+        "sound": "moorling-twang",
+        "beat": 4,
+        "beats": 1,
+        "pitch": "C3",
+        "gain": 0.72
+      },
+      {
+        "sound": "moorling-twang",
+        "beat": 5,
+        "beats": 1,
+        "pitch": "G3",
+        "gain": 0.72
+      },
+      {
+        "sound": "moorling-twang",
+        "beat": 6.5,
+        "beats": 1,
+        "pitch": "E3",
+        "gain": 0.72
+      },
+      {
+        "sound": "moorling-twang",
+        "beat": 7.5,
+        "beats": 0.5,
+        "pitch": "G3",
+        "gain": 0.72
+      },
+      {
+        "sound": "moorling-twang",
+        "beat": 8,
+        "beats": 1,
+        "pitch": "D3",
+        "gain": 0.72
+      },
+      {
+        "sound": "moorling-twang",
+        "beat": 9,
+        "beats": 1,
+        "pitch": "A3",
+        "gain": 0.72
+      },
+      {
+        "sound": "moorling-twang",
+        "beat": 10.5,
+        "beats": 1,
+        "pitch": "F3",
+        "gain": 0.72
+      },
+      {
+        "sound": "moorling-twang",
+        "beat": 11.5,
+        "beats": 0.5,
+        "pitch": "A3",
+        "gain": 0.72
+      },
+      {
+        "sound": "moorling-twang",
+        "beat": 12,
+        "beats": 1,
+        "pitch": "Bb2",
+        "gain": 0.72
+      },
+      {
+        "sound": "moorling-twang",
+        "beat": 13,
+        "beats": 1,
+        "pitch": "F3",
+        "gain": 0.72
+      },
+      {
+        "sound": "moorling-twang",
+        "beat": 14.5,
+        "beats": 1,
+        "pitch": "D3",
+        "gain": 0.72
+      },
+      {
+        "sound": "moorling-twang",
+        "beat": 15.5,
+        "beats": 0.5,
+        "pitch": "F3",
+        "gain": 0.72
+      },
+      {
+        "sound": "moorling-twang",
+        "beat": 16,
+        "beats": 1,
+        "pitch": "F3",
+        "gain": 0.72
+      },
+      {
+        "sound": "moorling-twang",
+        "beat": 17,
+        "beats": 1,
+        "pitch": "C4",
+        "gain": 0.72
+      },
+      {
+        "sound": "moorling-twang",
+        "beat": 18.5,
+        "beats": 1,
+        "pitch": "A3",
+        "gain": 0.72
+      },
+      {
+        "sound": "moorling-twang",
+        "beat": 19.5,
+        "beats": 0.5,
+        "pitch": "C4",
+        "gain": 0.72
+      },
+      {
+        "sound": "moorling-twang",
+        "beat": 20,
+        "beats": 1,
+        "pitch": "C3",
+        "gain": 0.72
+      },
+      {
+        "sound": "moorling-twang",
+        "beat": 21,
+        "beats": 1,
+        "pitch": "G3",
+        "gain": 0.72
+      },
+      {
+        "sound": "moorling-twang",
+        "beat": 22.5,
+        "beats": 1,
+        "pitch": "E3",
+        "gain": 0.72
+      },
+      {
+        "sound": "moorling-twang",
+        "beat": 23.5,
+        "beats": 0.5,
+        "pitch": "G3",
+        "gain": 0.72
+      },
+      {
+        "sound": "moorling-twang",
+        "beat": 24,
+        "beats": 1,
+        "pitch": "Bb2",
+        "gain": 0.72
+      },
+      {
+        "sound": "moorling-twang",
+        "beat": 25,
+        "beats": 1,
+        "pitch": "F3",
+        "gain": 0.72
+      },
+      {
+        "sound": "moorling-twang",
+        "beat": 26.5,
+        "beats": 1,
+        "pitch": "D3",
+        "gain": 0.72
+      },
+      {
+        "sound": "moorling-twang",
+        "beat": 27.5,
+        "beats": 0.5,
+        "pitch": "F3",
+        "gain": 0.72
+      },
+      {
+        "sound": "moorling-twang",
+        "beat": 28,
+        "beats": 1,
+        "pitch": "C3",
+        "gain": 0.72
+      },
+      {
+        "sound": "moorling-twang",
+        "beat": 29,
+        "beats": 1,
+        "pitch": "G3",
+        "gain": 0.72
+      },
+      {
+        "sound": "moorling-twang",
+        "beat": 30.5,
+        "beats": 1,
+        "pitch": "E3",
+        "gain": 0.72
+      },
+      {
+        "sound": "moorling-twang",
+        "beat": 31.5,
+        "beats": 0.5,
+        "pitch": "G3",
+        "gain": 0.72
+      }
+    ],
+    "clatterkin": [
+      {
+        "sound": "clatterkin-drawer",
+        "beat": 0,
+        "beats": 1,
+        "pitch": null,
+        "gain": 0.31
+      },
+      {
+        "sound": "clatterkin-shake",
+        "beat": 0.5,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.13
+      },
+      {
+        "sound": "clatterkin-clack",
+        "beat": 1,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.27
+      },
+      {
+        "sound": "clatterkin-shake",
+        "beat": 1.5,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.13
+      },
+      {
+        "sound": "clatterkin-drawer",
+        "beat": 2,
+        "beats": 1,
+        "pitch": null,
+        "gain": 0.31
+      },
+      {
+        "sound": "clatterkin-shake",
+        "beat": 2.5,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.13
+      },
+      {
+        "sound": "clatterkin-clack",
+        "beat": 3,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.27
+      },
+      {
+        "sound": "clatterkin-shake",
+        "beat": 3.5,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.13
+      },
+      {
+        "sound": "clatterkin-drawer",
+        "beat": 4,
+        "beats": 1,
+        "pitch": null,
+        "gain": 0.31
+      },
+      {
+        "sound": "clatterkin-shake",
+        "beat": 4.5,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.13
+      },
+      {
+        "sound": "clatterkin-clack",
+        "beat": 5,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.27
+      },
+      {
+        "sound": "clatterkin-shake",
+        "beat": 5.5,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.13
+      },
+      {
+        "sound": "clatterkin-drawer",
+        "beat": 6,
+        "beats": 1,
+        "pitch": null,
+        "gain": 0.31
+      },
+      {
+        "sound": "clatterkin-shake",
+        "beat": 6.5,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.13
+      },
+      {
+        "sound": "clatterkin-clack",
+        "beat": 7,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.27
+      },
+      {
+        "sound": "clatterkin-shake",
+        "beat": 7.5,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.13
+      },
+      {
+        "sound": "clatterkin-drawer",
+        "beat": 8,
+        "beats": 1,
+        "pitch": null,
+        "gain": 0.31
+      },
+      {
+        "sound": "clatterkin-shake",
+        "beat": 8.5,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.13
+      },
+      {
+        "sound": "clatterkin-clack",
+        "beat": 9,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.27
+      },
+      {
+        "sound": "clatterkin-shake",
+        "beat": 9.5,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.13
+      },
+      {
+        "sound": "clatterkin-drawer",
+        "beat": 10,
+        "beats": 1,
+        "pitch": null,
+        "gain": 0.31
+      },
+      {
+        "sound": "clatterkin-shake",
+        "beat": 10.5,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.13
+      },
+      {
+        "sound": "clatterkin-clack",
+        "beat": 11,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.27
+      },
+      {
+        "sound": "clatterkin-shake",
+        "beat": 11.5,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.13
+      },
+      {
+        "sound": "clatterkin-drawer",
+        "beat": 12,
+        "beats": 1,
+        "pitch": null,
+        "gain": 0.31
+      },
+      {
+        "sound": "clatterkin-shake",
+        "beat": 12.5,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.13
+      },
+      {
+        "sound": "clatterkin-clack",
+        "beat": 13,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.27
+      },
+      {
+        "sound": "clatterkin-shake",
+        "beat": 13.5,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.13
+      },
+      {
+        "sound": "clatterkin-drawer",
+        "beat": 14,
+        "beats": 1,
+        "pitch": null,
+        "gain": 0.31
+      },
+      {
+        "sound": "clatterkin-shake",
+        "beat": 14.5,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.13
+      },
+      {
+        "sound": "clatterkin-clack",
+        "beat": 15,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.27
+      },
+      {
+        "sound": "clatterkin-shake",
+        "beat": 15.5,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.13
+      },
+      {
+        "sound": "clatterkin-drawer",
+        "beat": 16,
+        "beats": 1,
+        "pitch": null,
+        "gain": 0.31
+      },
+      {
+        "sound": "clatterkin-shake",
+        "beat": 16.5,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.13
+      },
+      {
+        "sound": "clatterkin-clack",
+        "beat": 17,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.27
+      },
+      {
+        "sound": "clatterkin-shake",
+        "beat": 17.5,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.13
+      },
+      {
+        "sound": "clatterkin-drawer",
+        "beat": 18,
+        "beats": 1,
+        "pitch": null,
+        "gain": 0.31
+      },
+      {
+        "sound": "clatterkin-shake",
+        "beat": 18.5,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.13
+      },
+      {
+        "sound": "clatterkin-clack",
+        "beat": 19,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.27
+      },
+      {
+        "sound": "clatterkin-shake",
+        "beat": 19.5,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.13
+      },
+      {
+        "sound": "clatterkin-drawer",
+        "beat": 20,
+        "beats": 1,
+        "pitch": null,
+        "gain": 0.31
+      },
+      {
+        "sound": "clatterkin-shake",
+        "beat": 20.5,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.13
+      },
+      {
+        "sound": "clatterkin-clack",
+        "beat": 21,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.27
+      },
+      {
+        "sound": "clatterkin-shake",
+        "beat": 21.5,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.13
+      },
+      {
+        "sound": "clatterkin-drawer",
+        "beat": 22,
+        "beats": 1,
+        "pitch": null,
+        "gain": 0.31
+      },
+      {
+        "sound": "clatterkin-shake",
+        "beat": 22.5,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.13
+      },
+      {
+        "sound": "clatterkin-clack",
+        "beat": 23,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.27
+      },
+      {
+        "sound": "clatterkin-shake",
+        "beat": 23.5,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.13
+      },
+      {
+        "sound": "clatterkin-drawer",
+        "beat": 24,
+        "beats": 1,
+        "pitch": null,
+        "gain": 0.31
+      },
+      {
+        "sound": "clatterkin-shake",
+        "beat": 24.5,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.13
+      },
+      {
+        "sound": "clatterkin-clack",
+        "beat": 25,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.27
+      },
+      {
+        "sound": "clatterkin-shake",
+        "beat": 25.5,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.13
+      },
+      {
+        "sound": "clatterkin-drawer",
+        "beat": 26,
+        "beats": 1,
+        "pitch": null,
+        "gain": 0.31
+      },
+      {
+        "sound": "clatterkin-shake",
+        "beat": 26.5,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.13
+      },
+      {
+        "sound": "clatterkin-clack",
+        "beat": 27,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.27
+      },
+      {
+        "sound": "clatterkin-shake",
+        "beat": 27.5,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.13
+      },
+      {
+        "sound": "clatterkin-drawer",
+        "beat": 28,
+        "beats": 1,
+        "pitch": null,
+        "gain": 0.31
+      },
+      {
+        "sound": "clatterkin-shake",
+        "beat": 28.5,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.13
+      },
+      {
+        "sound": "clatterkin-clack",
+        "beat": 29,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.27
+      },
+      {
+        "sound": "clatterkin-shake",
+        "beat": 29.5,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.13
+      },
+      {
+        "sound": "clatterkin-drawer",
+        "beat": 30,
+        "beats": 1,
+        "pitch": null,
+        "gain": 0.31
+      },
+      {
+        "sound": "clatterkin-shake",
+        "beat": 30.5,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.13
+      },
+      {
+        "sound": "clatterkin-clack",
+        "beat": 31,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.27
+      },
+      {
+        "sound": "clatterkin-shake",
+        "beat": 31.5,
+        "beats": 0.5,
+        "pitch": null,
+        "gain": 0.13
+      }
+    ],
+    "bellowsby": [
+      {
+        "sound": "bellowsby-puff",
+        "beat": 0.5,
+        "beats": 0.5,
+        "pitch": "F3",
+        "gain": 0.18
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 0.5,
+        "beats": 0.5,
+        "pitch": "A3",
+        "gain": 0.18
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 0.5,
+        "beats": 0.5,
+        "pitch": "C4",
+        "gain": 0.18
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 1.5,
+        "beats": 0.5,
+        "pitch": "F3",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 1.5,
+        "beats": 0.5,
+        "pitch": "A3",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 1.5,
+        "beats": 0.5,
+        "pitch": "C4",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 2.5,
+        "beats": 0.5,
+        "pitch": "F3",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 2.5,
+        "beats": 0.5,
+        "pitch": "A3",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 2.5,
+        "beats": 0.5,
+        "pitch": "C4",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 4.5,
+        "beats": 0.5,
+        "pitch": "E3",
+        "gain": 0.18
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 4.5,
+        "beats": 0.5,
+        "pitch": "G3",
+        "gain": 0.18
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 4.5,
+        "beats": 0.5,
+        "pitch": "C4",
+        "gain": 0.18
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 6.5,
+        "beats": 0.5,
+        "pitch": "E3",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 6.5,
+        "beats": 0.5,
+        "pitch": "G3",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 6.5,
+        "beats": 0.5,
+        "pitch": "C4",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 7.5,
+        "beats": 0.5,
+        "pitch": "E3",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 7.5,
+        "beats": 0.5,
+        "pitch": "G3",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 7.5,
+        "beats": 0.5,
+        "pitch": "C4",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 8.5,
+        "beats": 0.5,
+        "pitch": "F3",
+        "gain": 0.18
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 8.5,
+        "beats": 0.5,
+        "pitch": "A3",
+        "gain": 0.18
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 8.5,
+        "beats": 0.5,
+        "pitch": "D4",
+        "gain": 0.18
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 9.5,
+        "beats": 0.5,
+        "pitch": "F3",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 9.5,
+        "beats": 0.5,
+        "pitch": "A3",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 9.5,
+        "beats": 0.5,
+        "pitch": "D4",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 10.5,
+        "beats": 0.5,
+        "pitch": "F3",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 10.5,
+        "beats": 0.5,
+        "pitch": "A3",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 10.5,
+        "beats": 0.5,
+        "pitch": "D4",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 12.5,
+        "beats": 0.5,
+        "pitch": "F3",
+        "gain": 0.18
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 12.5,
+        "beats": 0.5,
+        "pitch": "Bb3",
+        "gain": 0.18
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 12.5,
+        "beats": 0.5,
+        "pitch": "D4",
+        "gain": 0.18
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 14.5,
+        "beats": 0.5,
+        "pitch": "F3",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 14.5,
+        "beats": 0.5,
+        "pitch": "Bb3",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 14.5,
+        "beats": 0.5,
+        "pitch": "D4",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 15.5,
+        "beats": 0.5,
+        "pitch": "F3",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 15.5,
+        "beats": 0.5,
+        "pitch": "Bb3",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 15.5,
+        "beats": 0.5,
+        "pitch": "D4",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 16.5,
+        "beats": 0.5,
+        "pitch": "F3",
+        "gain": 0.18
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 16.5,
+        "beats": 0.5,
+        "pitch": "A3",
+        "gain": 0.18
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 16.5,
+        "beats": 0.5,
+        "pitch": "C4",
+        "gain": 0.18
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 17.5,
+        "beats": 0.5,
+        "pitch": "F3",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 17.5,
+        "beats": 0.5,
+        "pitch": "A3",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 17.5,
+        "beats": 0.5,
+        "pitch": "C4",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 18.5,
+        "beats": 0.5,
+        "pitch": "F3",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 18.5,
+        "beats": 0.5,
+        "pitch": "A3",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 18.5,
+        "beats": 0.5,
+        "pitch": "C4",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 20.5,
+        "beats": 0.5,
+        "pitch": "E3",
+        "gain": 0.18
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 20.5,
+        "beats": 0.5,
+        "pitch": "G3",
+        "gain": 0.18
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 20.5,
+        "beats": 0.5,
+        "pitch": "C4",
+        "gain": 0.18
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 22.5,
+        "beats": 0.5,
+        "pitch": "E3",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 22.5,
+        "beats": 0.5,
+        "pitch": "G3",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 22.5,
+        "beats": 0.5,
+        "pitch": "C4",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 23.5,
+        "beats": 0.5,
+        "pitch": "E3",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 23.5,
+        "beats": 0.5,
+        "pitch": "G3",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 23.5,
+        "beats": 0.5,
+        "pitch": "C4",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 24.5,
+        "beats": 0.5,
+        "pitch": "F3",
+        "gain": 0.18
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 24.5,
+        "beats": 0.5,
+        "pitch": "Bb3",
+        "gain": 0.18
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 24.5,
+        "beats": 0.5,
+        "pitch": "D4",
+        "gain": 0.18
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 25.5,
+        "beats": 0.5,
+        "pitch": "F3",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 25.5,
+        "beats": 0.5,
+        "pitch": "Bb3",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 25.5,
+        "beats": 0.5,
+        "pitch": "D4",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 26.5,
+        "beats": 0.5,
+        "pitch": "F3",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 26.5,
+        "beats": 0.5,
+        "pitch": "Bb3",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 26.5,
+        "beats": 0.5,
+        "pitch": "D4",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 28.5,
+        "beats": 0.5,
+        "pitch": "E3",
+        "gain": 0.18
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 28.5,
+        "beats": 0.5,
+        "pitch": "G3",
+        "gain": 0.18
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 28.5,
+        "beats": 0.5,
+        "pitch": "C4",
+        "gain": 0.18
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 30.5,
+        "beats": 0.5,
+        "pitch": "E3",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 30.5,
+        "beats": 0.5,
+        "pitch": "G3",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 30.5,
+        "beats": 0.5,
+        "pitch": "C4",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 31.5,
+        "beats": 0.5,
+        "pitch": "E3",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 31.5,
+        "beats": 0.5,
+        "pitch": "G3",
+        "gain": 0.135
+      },
+      {
+        "sound": "bellowsby-puff",
+        "beat": 31.5,
+        "beats": 0.5,
+        "pitch": "C4",
+        "gain": 0.135
+      }
+    ]
+  }
+}

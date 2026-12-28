@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "sounds": [
+    {
+      "id": "umbrelline-open",
+      "creature": "umbrelline",
+      "seconds": 1.5,
+      "pitch": null,
+      "description": "Soft snap of stretched umbrella cloth followed by five thin metal rib flicks."
+    },
+    {
+      "id": "umbrelline-chime",
+      "creature": "umbrelline",
+      "seconds": 4,
+      "pitch": "G5",
+      "root": "G5",
+      "description": "Struck aluminum chime bar with gentle metallic overtones and a long smooth decay."
+    },
+    {
+      "id": "postling-voice",
+      "creature": "postling",
+      "seconds": 3,
+      "pitch": "G4",
+      "root": "G4",
+      "description": "Soft, airy formant-filtered soprano sustaining an 'oo' vowel."
+    },
+    {
+      "id": "postling-paper",
+      "creature": "postling",
+      "seconds": 1.5,
+      "pitch": null,
+      "description": "Dry unfolding paper crinkles with a faint glass-bottle resonance."
+    },
+    {
+      "id": "mirrorwick-glass",
+      "creature": "mirrorwick",
+      "seconds": 6,
+      "pitch": "A4",
+      "root": "A4",
+      "description": "Steady, transparent wet-finger glass harmonica tone."
+    },
+    {
+      "id": "moorling-pluck",
+      "creature": "moorling",
+      "seconds": 1.6,
+      "pitch": "E3",
+      "root": "E3",
+      "description": "Karplus-Strong plucked thick gut bass string with a brief coarse fiber scrape."
+    },
+    {
+      "id": "clatterkin-spoon",
+      "creature": "clatterkin",
+      "seconds": 0.35,
+      "pitch": null,
+      "description": "Light, bright metallic tap of two teaspoons touching."
+    },
+    {
+      "id": "clatterkin-fork",
+      "creature": "clatterkin",
+      "seconds": 0.25,
+      "pitch": null,
+      "description": "Short springy metal twang of a plucked stainless-steel fork tine."
+    },
+    {
+      "id": "clatterkin-drawer",
+      "creature": "clatterkin",
+      "seconds": 0.4,
+      "pitch": null,
+      "description": "Low hollow wooden drawer bump with a faint cutlery rattle."
+    },
+    {
+      "id": "bellowsby-in",
+      "creature": "bellowsby",
+      "seconds": 4.8,
+      "pitch": "F3",
+      "root": "F3",
+      "description": "Accordion free-reed tone swelling louder as the bellows open."
+    },
+    {
+      "id": "bellowsby-out",
+      "creature": "bellowsby",
+      "seconds": 5.5,
+      "pitch": "F3",
+      "root": "F3",
+      "description": "Accordion free-reed tone sighing softer as the bellows close."
+    },
+    {
+      "id": "clatterkin-shake",
+      "creature": "clatterkin",
+      "seconds": 0.22,
+      "pitch": null,
+      "description": "Short sideways cluster of loose teaspoons clinking together."
+    },
+    {
+      "id": "postling-la",
+      "creature": "postling",
+      "seconds": 1.3,
+      "pitch": "B4",
+      "root": "B4",
+      "description": "Light formant-filtered soprano 'lah' syllable with a gentle onset scoop."
+    },
+    {
+      "id": "mirrorwick-tap",
+      "creature": "mirrorwick",
+      "seconds": 1.8,
+      "pitch": "C5",
+      "root": "C5",
+      "description": "Crisp high ping on the rim of a thin crystal goblet."
+    },
+    {
+      "id": "moorling-twang",
+      "creature": "moorling",
+      "seconds": 1,
+      "pitch": "F3",
+      "root": "F3",
+      "description": "Tight, snappy gut string pluck with a brief downward pitch twang."
+    },
+    {
+      "id": "clatterkin-clack",
+      "creature": "clatterkin",
+      "seconds": 0.2,
+      "pitch": null,
+      "description": "Warm hollow wooden knock of two wooden serving spoons."
+    },
+    {
+      "id": "bellowsby-puff",
+      "creature": "bellowsby",
+      "seconds": 0.75,
+      "pitch": "A3",
+      "root": "A3",
+      "description": "Short staccato accordion reed puff fading cleanly away."
+    }
+  ]
+}

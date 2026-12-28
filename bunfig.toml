@@ -1,0 +1,4 @@
+[install]
+exact = true
+# Resolve nothing published in the last 7 days. Versions already in bun.lock are unaffected.
+minimumReleaseAge = 604800

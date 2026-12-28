@@ -1,0 +1,30 @@
+{
+  "name": "shoalsong",
+  "version": "0.1.0",
+  "description": "Browser sound bench and song rules for a paused music game about lost sea objects",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "packageManager": "bun@1.4.5",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "render": "bun tools/render/index.ts",
+    "validate": "bun tools/validate.ts",
+    "lint": "biome check .",
+    "fmt": "biome check --write .",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test src tools",
+    "test:browser": "bun test ./src/bench/bench.browser.ts",
+    "check": "bun run lint && bun run typecheck && bun run validate && bun run test && bun run build"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@types/bun": "1.4.5",
+    "playwright-core": "1.66.0",
+    "typescript": "7.0.2",
+    "vite": "8.4.4",
+    "zod": "4.6.7"
+  }
+}

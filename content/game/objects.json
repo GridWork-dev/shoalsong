@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "objects": [
+    {
+      "creature": "mirrorwick",
+      "depth": "shore",
+      "pair": { "left": "postling", "right": "umbrelline" },
+      "foundAfter": null
+    },
+    {
+      "creature": "moorling",
+      "depth": "harbor",
+      "pair": { "left": "umbrelline", "right": "mirrorwick" },
+      "foundAfter": "mirrorwick"
+    },
+    {
+      "creature": "clatterkin",
+      "depth": "harbor",
+      "pair": { "left": "postling", "right": "moorling" },
+      "foundAfter": "moorling"
+    },
+    {
+      "creature": "bellowsby",
+      "depth": "harbor",
+      "pair": { "left": "moorling", "right": "umbrelline" },
+      "foundAfter": "clatterkin"
+    }
+  ]
+}
