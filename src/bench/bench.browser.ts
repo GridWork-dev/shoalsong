@@ -36,8 +36,11 @@ beforeAll(async () => {
 }, 60_000);
 afterAll(async () => {
   await browser?.close();
+  if (server?.httpServer && "closeAllConnections" in server.httpServer) {
+    server.httpServer.closeAllConnections();
+  }
   await server?.close();
-});
+}, 60_000);
 
 /** Opens a page and collects everything that goes wrong on it. */
 async function open(url: string) {
