@@ -104,10 +104,18 @@ export function createPlayer(
   }
 
   function settle() {
-    if (live && wanted && !running() && !document.hidden) live.context.resume().catch(() => {}); // Refused until a tap, which settles again.
+    if (live && wanted && !running() && live.context.state !== "closed" && !document.hidden)
+      live.context.resume().catch(() => {}); // Refused until a tap, which settles again.
 
     // A loop that would start on a hidden page waits until someone can see it.
-    if (live && sounds && wanted && !playhead && !document.hidden) {
+    if (
+      live &&
+      live.context.state !== "closed" &&
+      sounds &&
+      wanted &&
+      !playhead &&
+      !document.hidden
+    ) {
       live.mixer.listenFrom(ear);
       live.mixer.hear(heard);
       playhead = createPlayhead(live.context.currentTime + breath);
@@ -125,15 +133,22 @@ export function createPlayer(
   document.addEventListener("visibilitychange", settle);
   document.addEventListener("click", settle);
   window.addEventListener("pageshow", settle);
+  navigator.mediaDevices?.addEventListener?.("devicechange", settle);
 
   /** Call straight from a tap: phones only allow sound that starts inside one. */
   function ask() {
+    if (typeof AudioContext !== "function")
+      throw new Error("Web Audio is not supported by this browser");
     wanted = true;
     request++;
     clearTimeout(stopping);
     // Lets an iPhone play while its silent switch is on.
     if ("audioSession" in navigator) (navigator.audioSession as { type: string }).type = "playback";
-    if (!live) {
+    if (!live || live.context.state === "closed") {
+      if (live) {
+        playhead = undefined;
+        queued = [];
+      }
       const context = new AudioContext();
       live = { context, mixer: createMixer(context) };
       context.addEventListener("statechange", settle);

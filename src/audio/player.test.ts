@@ -65,6 +65,7 @@ class FakeContext extends EventTarget {
   /** During a phone call. */
   busy = false;
   async resume() {
+    if (this.state === "closed") throw new Error("Cannot resume a closed AudioContext");
     if (this.busy) throw new Error("Not allowed");
     this.become("running");
   }
@@ -90,6 +91,7 @@ const all = new Map(
 );
 
 const page = Object.assign(new EventTarget(), { hidden: false });
+const mediaDevices = new EventTarget();
 const names = ["document", "window", "AudioContext", "GainNode", "BiquadFilterNode"].concat(
   ["DynamicsCompressorNode", "WaveShaperNode", "AudioBufferSourceNode"],
   ["requestAnimationFrame", "cancelAnimationFrame"],
@@ -97,6 +99,8 @@ const names = ["document", "window", "AudioContext", "GainNode", "BiquadFilterNo
 const real = names.map(
   (name) => [name, Object.getOwnPropertyDescriptor(globalThis, name)] as const,
 );
+const realMediaDevices = Object.getOwnPropertyDescriptor(navigator, "mediaDevices");
+Object.defineProperty(navigator, "mediaDevices", { configurable: true, value: mediaDevices });
 Object.assign(globalThis, {
   document: page,
   window: new EventTarget(),
@@ -110,6 +114,8 @@ Object.assign(globalThis, {
   cancelAnimationFrame: (id: number) => clearTimeout(id),
 });
 afterAll(() => {
+  if (realMediaDevices) Object.defineProperty(navigator, "mediaDevices", realMediaDevices);
+  else Reflect.deleteProperty(navigator, "mediaDevices");
   for (const [name, was] of real)
     if (was) Object.defineProperty(globalThis, name, was);
     else Reflect.deleteProperty(globalThis, name);
@@ -413,4 +419,45 @@ test("whoever watches is told about changes and nothing else", async () => {
   expect(told.at(-1)).toBe("false ");
   expect(told).toContain("true postling,umbrelline");
   expect(told.every((line, i) => line !== told[i - 1])).toBe(true);
+});
+
+test("a closed AudioContext is replaced on the next Dive", async () => {
+  const player = createPlayer(home);
+  await player.dive();
+  await pass(1);
+  const first = FakeContext.made[0];
+  if (!first) throw new Error("Expected an AudioContext");
+  first.become("closed");
+  expect(player.playing()).toBe(false);
+
+  await player.dive();
+  expect(FakeContext.made).toHaveLength(2);
+  expect(player.playing()).toBe(true);
+  expect(FakeContext.made[1]?.starts).toContain(0.1);
+});
+
+test("missing Web Audio throws a clear error without leaving playback wanted", async () => {
+  const saved = globalThis.AudioContext;
+  Reflect.deleteProperty(globalThis, "AudioContext");
+  try {
+    const player = createPlayer(home);
+    await expect(player.dive()).rejects.toThrow("Web Audio is not supported");
+    expect(player.playing()).toBe(false);
+    expect(FakeContext.made).toHaveLength(0);
+  } finally {
+    Object.assign(globalThis, { AudioContext: saved });
+  }
+});
+
+test("a devicechange event resumes an interrupted context", async () => {
+  const player = createPlayer(home);
+  await player.dive();
+  await pass(1);
+  context().busy = true;
+  context().become("interrupted");
+  expect(player.playing()).toBe(false);
+  context().busy = false;
+  mediaDevices.dispatchEvent(new Event("devicechange"));
+  await settled();
+  expect(player.playing()).toBe(true);
 });

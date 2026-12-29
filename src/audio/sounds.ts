@@ -17,6 +17,8 @@ const yieldTurn = () => new Promise<void>((resolve) => setTimeout(resolve, 0));
 export async function loadSounds(
   onProgress?: (done: number, total: number) => void,
 ): Promise<Sounds> {
+  if (typeof AudioBuffer !== "function")
+    throw new Error("Web Audio is not supported by this browser");
   const bank = new Map<string, Sound>();
   const total = library.sounds.length;
   for (const [index, { id, root }] of library.sounds.entries()) {
