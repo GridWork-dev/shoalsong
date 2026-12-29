@@ -7,17 +7,30 @@ import type { Sound } from "./sounds";
 /** Just enough of Web Audio to see what is connected, what was played and when it ended. */
 class FakeParam {
   value = 0;
+  targets: number[] = [];
   setValueAtTime = () => this;
   linearRampToValueAtTime = () => this;
-  setTargetAtTime = () => this;
+  setTargetAtTime = (value: number) => {
+    this.targets.push(value);
+    return this;
+  };
 }
 class FakeNode extends EventTarget {
   from = new Set<FakeNode>();
   to = new Set<FakeNode>();
   gain = new FakeParam();
   detune = new FakeParam();
-  constructor(readonly context: FakeContext) {
+  curve: Float32Array | null = null;
+  type: string | undefined;
+  constructor(
+    readonly context: FakeContext,
+    options?: { curve?: Float32Array | null; gain?: number; detune?: number; type?: string },
+  ) {
     super();
+    if (options?.curve) this.curve = options.curve;
+    if (options?.gain !== undefined) this.gain.value = options.gain;
+    if (options?.detune !== undefined) this.detune.value = options.detune;
+    this.type = options?.type;
     context.nodes.push(this);
   }
   connect(next: FakeNode) {
@@ -120,6 +133,7 @@ afterAll(() => {
     if (was) Object.defineProperty(globalThis, name, was);
     else Reflect.deleteProperty(globalThis, name);
 });
+const { createMixer } = await import("./mixer");
 const { createPlayer } = await import("./player");
 
 beforeEach(() => {
@@ -460,4 +474,45 @@ test("a devicechange event resumes an interrupted context", async () => {
   mediaDevices.dispatchEvent(new Event("devicechange"));
   await settled();
   expect(player.playing()).toBe(true);
+});
+
+test("mixer controls mute, depth muffling, pause fade, and soft-clip ceiling", () => {
+  const ctx = new FakeContext();
+  const mixer = createMixer(ctx as unknown as BaseAudioContext);
+  const shaper = ctx.nodes.find((node) => node.curve !== null);
+  const curve = shaper?.curve;
+  if (!curve) throw new Error("Expected a soft-clip WaveShaperNode");
+  const at = (x: number) => curve[Math.round((x + 1) * 1024)] ?? Number.NaN;
+  expect(at(0.5)).toBeCloseTo(0.5, 4);
+  expect(at(-0.5)).toBeCloseTo(-0.5, 4);
+  expect(at(1)).toBeGreaterThan(0.9);
+  expect(at(1)).toBeLessThan(0.96);
+  expect(at(-1)).toBeCloseTo(-at(1), 4);
+
+  // Master is the first GainNode created in createMixer (after destination).
+  const master = ctx.nodes.find((node) => node.gain.value > 0);
+  if (!master) throw new Error("Expected a master GainNode");
+  mixer.fade(false);
+  expect(master.gain.targets.at(-1)).toBe(0);
+  mixer.fade(true);
+  expect(master.gain.targets.at(-1)).toBeGreaterThan(0);
+
+  // Filters are the two lowpass BiquadFilterNodes (shore, then harbor).
+  const [shoreFilter, harborFilter] = ctx.nodes.filter((node) => node.type === "lowpass");
+  if (!shoreFilter || !harborFilter) throw new Error("Expected shore and harbor filters");
+  mixer.listenFrom("shore");
+  expect(shoreFilter.detune.targets.at(-1)).toBeGreaterThan(0);
+  expect(harborFilter.detune.targets.at(-1)).toBe(0);
+  mixer.listenFrom("harbor");
+  expect(shoreFilter.detune.targets.at(-1)).toBe(0);
+  expect(harborFilter.detune.targets.at(-1)).toBeGreaterThan(0);
+
+  // Channels feed directly into each depth's filter: 1 heard creature, 5 muted per depth.
+  const shoreChannels = [...shoreFilter.from];
+  expect(shoreChannels).toHaveLength(6);
+  mixer.hear(new Set(["postling"]));
+  const targets = shoreChannels.map((ch) => ch.gain.targets.at(-1));
+  expect(targets.filter((v) => v === 1)).toHaveLength(1);
+  expect(targets.filter((v) => v === 0)).toHaveLength(5);
+  expect(targets[0]).toBe(1);
 });
