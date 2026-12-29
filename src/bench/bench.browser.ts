@@ -307,6 +307,55 @@ for (const kind of ["mouse", "touch"] as const)
     await page.close();
   }, 60_000);
 
+test("a second finger does not cut short an active touch drag", async () => {
+  const { page, problems } = await open(address());
+  const spot = page.getByRole("button", { name: "Postling, shore spot 1" });
+  const empty = page.getByRole("button", { name: "Empty, shore spot 4" });
+  const [from, to] = await Promise.all([spot.boundingBox(), empty.boundingBox()]);
+  if (!from || !to) throw new Error("The spots are not on the page");
+
+  const start = { x: from.x + from.width / 2, y: from.y + from.height / 2 };
+  const target = { x: to.x + to.width / 2, y: to.y + to.height / 2 };
+  await spot.evaluate(
+    (el, { start, target }) => {
+      const fire = (type: string, pointerId: number, x: number, y: number) =>
+        el.dispatchEvent(
+          new PointerEvent(type, {
+            bubbles: true,
+            pointerId,
+            pointerType: "touch",
+            button: 0,
+            clientX: x,
+            clientY: y,
+          }),
+        );
+      fire("pointerdown", 1, start.x, start.y);
+      fire("pointermove", 1, target.x, target.y);
+      // A stray second pointer touches and lifts on the same spot while pointer 1 is still dragging.
+      fire("pointerdown", 2, start.x + 4, start.y + 4);
+      fire("pointerup", 2, start.x + 4, start.y + 4);
+    },
+    { start, target },
+  );
+  expect(await page.locator(".spot.dragging").count()).toBe(1);
+
+  await spot.evaluate((el, target) => {
+    el.dispatchEvent(
+      new PointerEvent("pointerup", {
+        bubbles: true,
+        pointerId: 1,
+        pointerType: "touch",
+        button: 0,
+        clientX: target.x,
+        clientY: target.y,
+      }),
+    );
+  }, target);
+  await page.getByRole("button", { name: "Postling, shore spot 4" }).waitFor();
+  expect(problems).toEqual([]);
+  await page.close();
+}, 60_000);
+
 test("a browser that holds the sound back is said to", async () => {
   const { page } = await open(address());
   await page.evaluate(() => {

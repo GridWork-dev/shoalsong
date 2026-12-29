@@ -43,6 +43,7 @@ let song = initialLink ? songById(initialLink.songId) : defaultSong;
 let picked: number | null = null;
 let wasPlaying = false;
 let waitingForSound = false;
+let waitTimer: ReturnType<typeof setTimeout> | undefined;
 const muted = new Set<CreatureId>();
 const solo = new Set<CreatureId>();
 
@@ -55,6 +56,7 @@ export const player = createPlayer(toArrangement(spots), song.id, (done, total) 
 Object.assign(window, { bench: player });
 
 dive.addEventListener("click", async () => {
+  clearTimeout(waitTimer);
   if (player.playing()) {
     waitingForSound = false;
     return player.pause();
@@ -63,7 +65,8 @@ dive.addEventListener("click", async () => {
   say(`${loadingPrefix}…`);
   try {
     await player.dive();
-    setTimeout(() => {
+    clearTimeout(waitTimer);
+    waitTimer = setTimeout(() => {
       if (waitingForSound && !player.playing() && status.textContent?.startsWith(loadingPrefix)) {
         say(heldBack);
       }
@@ -205,7 +208,7 @@ for (const [i, button] of buttons.entries()) {
   });
 
   button.addEventListener("pointerdown", (event) => {
-    if (event.button !== 0 || !spots[i]) return;
+    if (from || event.button !== 0 || !spots[i]) return;
     from = { x: event.clientX, y: event.clientY, pointer: event.pointerId };
     // From here on every move and the release come to this spot, wherever they happen.
     button.setPointerCapture(event.pointerId);
@@ -223,14 +226,18 @@ for (const [i, button] of buttons.entries()) {
     const under = document.elementFromPoint(event.clientX, event.clientY)?.closest(".spot");
     aim(buttons.find((b) => b === under && b !== button) ?? null);
   });
-  button.addEventListener("pointerup", () => {
+  button.addEventListener("pointerup", (event) => {
+    if (event.pointerId !== from?.pointer) return;
     const target = over ? buttons.indexOf(over) : -1;
     const dropped = dragging && target >= 0;
     letGo();
     if (dropped) move(i, target);
   });
   // Also when the press is cancelled or taken away. After a normal release it changes nothing.
-  button.addEventListener("lostpointercapture", letGo);
+  button.addEventListener("lostpointercapture", (event) => {
+    if (event.pointerId !== from?.pointer) return;
+    letGo();
+  });
 }
 
 document.addEventListener("keydown", (event) => {
@@ -320,7 +327,10 @@ songSwitch.addEventListener("change", () => {
 
 function light() {
   const playing = player.playing();
-  if (playing) waitingForSound = false;
+  if (playing) {
+    waitingForSound = false;
+    clearTimeout(waitTimer);
+  }
   dive.textContent = playing ? "Pause" : "Dive";
   dive.classList.toggle("playing", playing);
   // Said out loud too, whether it was a tap or a phone call.
