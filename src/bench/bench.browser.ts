@@ -118,7 +118,8 @@ test("one tap starts it, and a keyboard swap changes the song within a beat", as
   const taps = notes.filter((n) => n.creature === "clatterkin");
   const moved = taps.filter((n) => n.depth === "shore").map((n) => n.start);
   expect(taps.filter((n) => n.start < before).every((n) => n.depth === "harbor")).toBe(true);
-  expect(Math.min(...moved)).toBeLessThan(after + beat);
+  // Up there it taps at least once a beat, and notes are queued 0.15 s before they sound.
+  expect(Math.min(...moved)).toBeLessThan(after + beat + 0.15);
   expect(taps.filter((n) => n.start > after + beat).every((n) => n.depth === "shore")).toBe(true);
   const names = notes.map((n) => `${n.creature} ${n.sound} ${n.pitch} ${n.start}`);
   expect(new Set(names).size).toBe(names.length);
